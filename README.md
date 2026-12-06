@@ -13,7 +13,7 @@ Story 2: Do avatar selection and image generation perpetuate bias?
 
 Test record for Story 2: "Do avatar selection and image generation perpetuate bias?"
 
-Read the article: [Substack link]
+Read the article: https://innovationkj.substack.com/p/ethical-ai-use-case-20-stories-i
 
 ## The test
 - Tool: Google Gemini, Auto mode (Gemini chooses the model; the model used is not shown)
