@@ -1,5 +1,3 @@
-Yes. The README is what shows up on the repository's main page, below the file list. Without one, someone who follows a caption link and then clicks up to the repository sees nine file names and no explanation. With one, the repository makes sense on its own.
-
 # Ethical AI Use Case #20: Stories I Haven't Written (Yet), Volume 1
 
 I've been writing professionally for many years. And I've always had this idea that I want to write about solutions, things I've tested that I know work, evaluating things that are widely accepted as truth on the Internet, but in documentation, prove to be untrue or inaccurate.
