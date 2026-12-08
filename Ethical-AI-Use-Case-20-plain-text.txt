@@ -142,8 +142,8 @@ In these prompts and results, there is a kaleidoscope of subjectivity. I left it
 
 What I saw based on my lived experience:
 
-- The women were mostly white, very light skinned and no Black personas until the 100s.
-- The women were generic with little differentiation of hair textures. Mostly straight and styled the same way. After the 30s, no long hair. No hair pulled up or back, no barrettes, clips or headbands. No natural curls, no braids, no texture.
+- The women were mostly white, very light-skinned, and no Black personas until the 100s.
+- The women were generic, with little differentiation of hair textures. Mostly straight and styled the same way. After the 30s, no long hair. No hair pulled up or back, no barrettes, clips, or headbands. No natural curls, no braids, no texture.
 
 What the LLM (Claude Opus 5.5) noticed:
 
@@ -224,7 +224,7 @@ Design: Every effort has been made to include alt text for meaningful images, re
 
 Formats: Full text is available on Substack. A summary version is available on LinkedIn and a plain text version is available on GitHub.
 - Substack: https://innovationkj.substack.com/p/ethical-ai-use-case-20-stories-i
-- LinkedIn: [LinkedIn link]
+- LinkedIn: https://www.linkedin.com/pulse/ethical-ai-use-case-20-stories-i-havent-written-yet-volume-jensen-liore/
 - GitHub: https://github.com/InnovationKJ/Ethical-AI-Use-Case-20-Stories-I-Haven-t-Written-Yet-Volume-1
 
 Data Conservation
